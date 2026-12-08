@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>بونيستا | قهوة مختصة · السعودية</title>
+<meta name="description" content="بونيستا: قهوة مختصة من السعودية بأسعارها الحقيقية والطلب على واتساب.">
+<meta property="og:title" content="بونيستا">
+<meta property="og:description" content="بونيستا: قهوة مختصة من السعودية بأسعارها الحقيقية والطلب على واتساب.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f4033">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Tajawal',system-ui,-apple-system,sans-serif;background:#faf7f0;color:#1c2a24;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:92px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 12px}
+header.top{position:sticky;top:0;z-index:30;background:rgba(250,247,240,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e7e0d2}
+.top-in{display:flex;align-items:center;gap:10px;padding:9px 0}
+.mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(160deg,#1c6a52,#0b3227);color:#f6e3a8;display:grid;place-items:center;font-weight:800;font-size:18px;flex:0 0 auto}
+.bn{font-weight:800;font-size:17px;line-height:1.2}
+.bt{font-size:11px;color:#6b7a72}
+.free{margin-inline-start:auto;font-size:10.5px;font-weight:700;color:#14513f;background:#e8f2ec;border:1px solid #cfe3d7;padding:5px 8px;border-radius:999px;white-space:nowrap}
+.hero{margin:12px 0 2px;border-radius:18px;padding:20px 16px;background:radial-gradient(130% 120% at 88% 0%,#1c6a52 0%,#124736 55%,#0b3227 100%);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -40px -70px auto;width:190px;height:190px;border-radius:50%;background:rgba(246,227,168,.12)}
+.hero h1{margin:0 0 6px;font-size:22px;line-height:1.35;font-weight:800;position:relative}
+.hero p{margin:0;font-size:13px;color:#dcece4;max-width:36ch;position:relative}
+.hb{display:inline-block;margin-top:12px;background:rgba(246,227,168,.15);border:1px solid rgba(246,227,168,.34);color:#f6e3a8;font-size:11.5px;font-weight:700;padding:6px 10px;border-radius:999px;position:relative}
+.sec{display:flex;align-items:baseline;gap:8px;margin:18px 0 10px}
+.sec h2{margin:0;font-size:16px;font-weight:800}
+.sec span{font-size:11.5px;color:#7b8a82}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.card{background:#fff;border:1px solid #ece5d8;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.ph{position:relative;aspect-ratio:1/1;background:#f1ece1}
+.ph img{width:100%;height:100%;object-fit:cover}
+.off{position:absolute;top:6px;inset-inline-start:6px;background:#b4341f;color:#fff;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:999px}
+.bd{padding:8px 9px 10px;display:flex;flex-direction:column;gap:3px;flex:1}
+.nm{font-size:12.5px;font-weight:700;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:35px}
+.ds{font-size:10.5px;color:#7b8a82;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pr{margin-top:auto;display:flex;align-items:baseline;gap:6px;padding-top:5px}
+.pr b{font-size:14px;font-weight:800;color:#14513f}
+.pr s{font-size:11px;color:#a9a294}
+.add{margin-top:6px;width:100%;border:0;border-radius:10px;background:#14513f;color:#fff;font-family:inherit;font-size:12.5px;font-weight:700;padding:9px 6px;cursor:pointer}
+.add:active{transform:scale(.98)}
+.add.in{background:#e8f2ec;color:#14513f;border:1px solid #cfe3d7}
+.bar{position:fixed;inset-inline:0;bottom:0;z-index:40;background:#0f4033;color:#fff;border-top:1px solid rgba(255,255,255,.14);padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:none}
+.bar.on{display:block}
+.bar-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.tot{font-size:11px;color:#c8ddd3}
+.tot b{display:block;font-size:16px;color:#fff;font-weight:800}
+.go{margin-inline-start:auto;background:#f6e3a8;color:#123b2f;border:0;border-radius:11px;padding:11px 14px;font-family:inherit;font-weight:800;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.cnt{background:#b4341f;color:#fff;border-radius:999px;font-size:11px;padding:1px 6px;font-weight:800}
+.sheet{position:fixed;inset:0;z-index:50;display:none}
+.sheet.on{display:block}
+.scrim{position:absolute;inset:0;background:rgba(12,30,24,.45)}
+.panel{position:absolute;inset-inline:0;bottom:0;background:#faf7f0;border-radius:18px 18px 0 0;max-height:86vh;display:flex;flex-direction:column}
+.ph2{display:flex;align-items:center;padding:14px 14px 10px;border-bottom:1px solid #e7e0d2}
+.ph2 b{font-size:15px}
+.x{margin-inline-start:auto;background:#efe8db;border:0;width:30px;height:30px;border-radius:50%;font-size:16px;cursor:pointer;line-height:1;color:#1c2a24}
+.items{overflow:auto;padding:6px 14px;flex:1}
+.it{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid #ece5d8;align-items:center}
+.it img{width:52px;height:52px;border-radius:9px;object-fit:cover;background:#eee;flex:0 0 auto}
+.it .t{flex:1;font-size:12.5px;font-weight:700;line-height:1.35}
+.it .p{font-size:11.5px;color:#7b8a82;font-weight:400;margin-top:2px}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:26px;height:26px;border-radius:8px;border:1px solid #d9d0be;background:#fff;font-size:15px;cursor:pointer;line-height:1;color:#1c2a24}
+.sum{padding:12px 14px calc(14px + env(safe-area-inset-bottom));border-top:1px solid #e7e0d2;background:#fff}
+.row{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin-bottom:10px}
+.row b{font-size:16px;color:#14513f}
+.empty{padding:26px 14px;text-align:center;color:#8a978f;font-size:13px}
+footer{margin-top:26px;background:#0f4033;color:#d7e6de;padding:22px 0 26px}
+footer .wrap{display:flex;flex-direction:column;gap:8px}
+footer b{color:#fff;font-size:14px}
+footer p{margin:0;font-size:11.5px;line-height:1.75;color:#b9d0c6}
+footer a{color:#f6e3a8}
+.credit{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.12);font-size:11px;color:#9db8ac;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.credit a{color:#f6e3a8;font-weight:700}
+@media(min-width:720px){
+ body{padding-bottom:0}
+ .grid{grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:14px}
+ .hero{padding:34px 28px;margin-top:18px}
+ .hero h1{font-size:31px}
+ .hero p{font-size:15px}
+ .nm{font-size:14px;min-height:39px}
+ .pr b{font-size:16px}
+ .add{font-size:13px;padding:10px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap top-in">
+  <div class="mark">ط</div>
+  <div><div class="bn">بونيستا</div><div class="bt">قهوة مختصة · السعودية</div></div>
+  <div class="free">اطلب على واتساب</div>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>قهوة مختصة محمصة طازة</h1>
+    <p>حبوب قهوة بأسعارها الحقيقية. اختار اللي يعجبك وابعت الطلب على واتساب.</p>
+    <div class="hb">24 منتج معروض الآن</div>
+  </section>
+  <div class="sec"><h2>منتجاتنا</h2><span>الأسعار بـالريال السعودي</span></div>
+  <div class="grid" id="grid"></div>
+</main>
+<footer><div class="wrap">
+  <b>بونيستا</b>
+  <p>بونيستا: محمصة قهوة مختصة في السعودية.</p>
+  <p>للطلب والاستفسار على واتساب: <a href="https://wa.me/966553033783">‎+966553033783</a></p>
+  <div class="credit"><span>تصميم وتطوير: المهندس أسامة ربيع</span><a href="https://usamarabie.github.io/Portfolio/" target="_blank" rel="noopener">· الملف الشخصي</a></div>
+</div></footer>
+<div class="bar" id="bar"><div class="bar-in">
+  <div class="tot">الإجمالي <b id="barTotal">0 ر.س</b></div>
+  <button class="go" id="go">إتمام الطلب <span class="cnt" id="barCnt">0</span></button>
+</div></div>
+<div class="sheet" id="sheet">
+  <div class="scrim" id="scrim"></div>
+  <div class="panel">
+    <div class="ph2"><b>سلة الطلب</b><button class="x" id="close" aria-label="إغلاق">×</button></div>
+    <div class="items" id="items"></div>
+    <div class="sum">
+      <div class="row"><span>الإجمالي</span><b id="sumTotal">0 ر.س</b></div>
+      <button class="go" id="send" style="width:100%">إرسال الطلب على واتساب</button>
+    </div>
+  </div>
+</div>
+<script id="data" type="application/json">[{"id": "Col.Pom.Bun.Bea.Ret.100", "name": "Infused Colombia Pomegranate", "desc": "Colombia Pomegranate– 100g", "price": 29.9, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/0284e1c2-c3af-43f4-8287-483b92d78fef.jpg"}, {"id": "Col.Gre.Bun.Bea.Ret.100", "name": "Infused Colombia - Green Apple", "desc": "Colombia Pomegranate– 100g", "price": 29.99, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/1a755e50-d03d-49fc-b7d9-766e0c76a8d4.jpg"}, {"id": "New.Sti.Bun.Mer.Ret.pcs", "name": "New Bunista Stickers 2", "desc": "Collection of stickers designed specifically for Bunista and its loyal Clients, You can use it on your personal stuff such as: Laptop Mobile Phone, Cups.", "price": 9.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/9ac95da2-5144-43d5-9e53-9d25290afc18.jpg"}, {"id": "Bun.Cer.Mug.Ret", "name": "Bunista Mug", "desc": "Bunista Mug", "price": 49.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/b315964c-378a-41d6-9c82-aa57744ed3ad.jpg"}, {"id": "Bra.Bag.Bun.Bun.Ret.box", "name": "5 Drip Bag Brazil", "desc": "Brazil coffee on a drip bag Brew your favorite coffee everywhere When everyday life is getting busier. Sometimes we forget to enjoy a cup of coffee. Now you can brew your favorite specialty coffee easily", "price": 29.99, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/ed59701f-8da3-4fd9-a827-892ab9d48d6a.jpg"}, {"id": "Nat.Day.Bun.Bun.Ret.196", "name": "National Day Bundle 196 - Free Delivery", "desc": "National Day Bundle", "price": 196.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/89608069-e133-403b-a3b7-6bd10c37f871.jpg"}, {"id": "Bun.Sti.Bun.Mer.Ret.box.1", "name": "Bunista Stickers (Gift)", "desc": "Collection of stickers designed specifically for Bunista and its loyal Clients, You can use it on your personal stuff such as: Laptop Mobile Phone, Cups.", "price": 9.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/2e2235f8-d98a-4960-9c3b-c8412b6f6d6d.png"}, {"id": "Sam.Bun.Bun.Bea.WHO.5", "name": "Sampler Pack Bundle", "desc": "The sampler pack will include the following items:  Ethiopia Buna Buna 100g Brazil Serra Negra 100g Colombia Huila 100g Guatemala 100g Uganda 100g", "price": 99.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/6177d4aa-8d99-4f9e-a0c1-fc6a1c1b9d18.jpg"}, {"id": "Red.Car.Bun.Mer.Ret", "name": "Bunista Red Brewing Carpet", "desc": "اضف لمسة من الفخامة والأناقة إلى عالم تحضير القهوة الخاص بك مع سجادة تحضير القهوة من بونيستا التي تجعل تجربة تحضير القهوة أكثر تميزًا. مواصفات سجادة تحضير القهوة من بونيستا: - مصنوعة من قماش عالي الجودة، ومتينة. - مناسبة جدًا كديكور منزلي. مناسبة للمنزل، المطبخ، غرفة الطعام، غرفة المعيشة، الفندق، المطعم، البار، المقهى، إلخ. مميزات سجادة تحضير القهوة من بونيستا:  - تم تصنيع هذه السجادة من مواد عالي", "price": 30.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/6e658e67-ac7a-4cb2-9937-bf20503ee734.jpg"}, {"id": "Col.lim.Bun.Bea.Ret.100", "name": "Infused Colombia Lime", "desc": "Colombia Lime– 100g", "price": 29.99, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/6698fe8d-1ee2-448a-9f1b-c29b7f398c34.jpg"}, {"id": "Bun.Sti.Bun.Mer.Ret.box", "name": "Bunista Stickers (Gift2)", "desc": "Collection of stickers designed specifically for Bunista and its loyal Clients, You can use it on your personal stuff such as: Laptop Mobile Phone, Cups.", "price": 9.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/b17f7b08-1e42-4fca-97e9-ba585c402a38.jpg"}, {"id": "Cof.fil.v60.too.ret.pc", "name": "Bunista V60 Paper Filters (02) – 100 Sheets", "desc": "Bunista V60 Paper Filters (02) – 100 Sheets Brew cleaner, brighter cups with Bunista V60 Paper Filters. Designed to deliver a balanced and consistent extractio", "price": 19.9, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/14c81cb0-b527-4516-9361-4361538b980a.jpg"}, {"id": "Bun.Fru.box.Bun.Ret", "name": "Tutti Frutti Bundle - Fruit Basket", "desc": "The \"Tutti Frutti\" collection includes four coffee varieties 250g Ethiopian Fruity 250g Brazil Desafinado 250g Honduras Carlos Mejía 250g Ethiopia Buna Buna", "price": 149.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/275c1d53-c308-458a-a6d1-6d54d18078df.jpg"}, {"id": "Gif.Box.Bun.Bun.Ret", "name": "Bunista Drip Box (24 Drip Coffee Bags + Stickers + 18 Paper Cups)", "desc": "Bunista Drip Box (24 Drip Coffee Bags + Stickers + 18 Paper Cups)", "price": 109.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/4681278a-de3c-4c64-a8fc-71b480aa9053.jpg"}, {"id": "Sil.Cup.Spo.too.ret.pc", "name": "Bunista Sweet Spoon", "desc": "Engraved with \"Sweet\" for a refined touch and a unique tasting experience. Premium Stainless Steel construction for durability and shine. Ergonomically designed for comfort and balance during cupping or tasting. Signature Bunista branding for a professional finish. Add it to your collection today and taste coffee like never before☕", "price": 40.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/8ebe7f3e-1f5b-47ff-aba9-18020fe4ffd5.jpg"}, {"id": "Eid.Git.Bun.Bun.Ret", "name": "Bunista 50 Drip Box (50 Drip Coffee Bags + Stickers)", "desc": "Bunista Gift Box (50 Drip Coffee Bags + Stickers)", "price": 189.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/91099e0f-9256-43d0-9f48-61aaf47e717f.jpg"}, {"id": "Col.Bag.Bun.Bun.Ret.box", "name": "5 Drip Bag Colombia", "desc": "Colombia coffee on a drip bag Brew your favorite coffee everywhere When everyday life is getting busier. Sometimes we forget to enjoy a cup of coffee.  Now you can brew your favorite specialty coffee easily.", "price": 29.99, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/2218e58e-38ba-49ad-8b63-8b149d7bc454.jpg"}, {"id": "Mat.Bun.Bun.Bun.Ret", "name": "(3) Matcha San Bundle", "desc": "Three Piece Matcha Bundle :Set Contents .Three tins of organic ceremonial matcha (30g each)  .Free paper cups .Free drip bags .Bunista stickers", "price": 179.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/4bca9be8-3a51-4405-9c11-b0e121414cb3.jpg"}, {"id": "sau.cup.Bun.WHO.IDZ", "name": "Bunista Paper Cups", "desc": "أكواب بونيستا الورقية مطبوعة بشعار بونيستا مصممة بطبقتين من الورق وذلك للحفاظ على حرارة القهوة لفترة أطول، سعة الكوب ٢٦٠ مل (٩ اونص)، كل شدة تحتوي على ٢٠ كوب بدون غطاء.", "price": 39.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/5dc6d9ca-2a37-4500-afb6-df41df6daac5.jpg"}, {"id": "New.Eth.Bun.Bun.Ret", "name": "Bunis Ethiopian Drip Box (24 Ethiopia Buna Buna Drip Bags + 24 Cups + Bunista Stickers)", "desc": "Bunis Ethiopian Drip Box (24 Ethiopia Buna Buna Drip Bags + 24 Cups + Bunista Stickers)", "price": 119.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/dad0a6b4-f17e-4cbf-a0f8-b49bd900fac7.jpg"}, {"id": "Eth.Bag.Bun.Bun.Ret.box", "name": "5 Drip Bag Ethiopia", "desc": "Ethiopia coffee on a drip bag Brew your favorite coffee everywhere When everyday life is getting busier. Sometimes we forget to enjoy a cup of coffee. Now you can brew your favorite specialty coffee easily.", "price": 29.99, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/037a547e-7aaf-4874-9fc2-ef9c5e9c5140.jpg"}, {"id": "Bun.Nat.Day.93.Bnd", "name": "Espresso & Filter Bundle", "desc": "Includes:  250g of Brazil Serra Negra 250g of Colombia Huila  250g of Ethiopia 250g of Brazil Desafinado 250g of Ethiopian Fruity 250g of Uganda", "price": 299.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/fc6fc3f9-4434-4866-997e-5f2387aaf3ce.jpg"}, {"id": "Cof.Mat.Bun.Bun.Ret", "name": "Coffee & Matcha Bundle", "desc": "Suitable for Espresso & Filter Coffees Matcha Bundle Includes:  1- 250g of Ethiopian Fruity 3- 250g of Brazil Serra Negra 2- 250g of Colombia Huila", "price": 199.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/7e006503-828b-4630-a0b7-f53af8fce7e9.jpg"}, {"id": "Mat.Mor.Ing.Ret.500", "name": "Ceremonial Japanese Matcha", "desc": "Organic Ceremonial Japanese Matcha Powder", "price": 59.0, "old": null, "img": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/9d8d5d44-fe27-4c5a-8e51-81f71326b72f/c480a663-d956-46e2-bb1a-b97128c45942.jpg"}]</script>
+<script>
+(function(){
+  var DATA = JSON.parse(document.getElementById('data').textContent);
+  var WA = '966553033783', KEY = 'cart_bunista-store_v1';
+  var byId = {};
+  DATA.forEach(function(p){ byId[p.id] = p; });
+  var cart = {};
+  try { cart = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e) { cart = {}; }
+  function money(n){
+    var v = Math.round(n * 100) / 100;
+    var s = (v % 1 === 0) ? String(v) : v.toFixed(2);
+    return s.replace(/\B(?=(\d{3})+(?!\d))/g, ',') + ' ر.س';
+  }
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch(e){} }
+  function total(){ var t = 0; for (var k in cart) { if (byId[k]) t += byId[k].price * cart[k]; } return t; }
+  function count(){ var c = 0; for (var k in cart) { c += cart[k]; } return c; }
+  function renderGrid(){
+    var g = document.getElementById('grid'), h = '';
+    DATA.forEach(function(p){
+      var off = (p.old && p.old > p.price) ? Math.round((1 - p.price / p.old) * 100) : 0;
+      h += '<div class="card"><div class="ph"><img loading="lazy" src="' + p.img + '" alt="' + esc(p.name) + '">' +
+           (off ? '<span class="off">-' + off + '%</span>' : '') + '</div><div class="bd">' +
+           '<div class="nm">' + esc(p.name) + '</div>' +
+           (p.desc ? '<div class="ds">' + esc(p.desc) + '</div>' : '') +
+           '<div class="pr"><b>' + money(p.price) + '</b>' + (off ? '<s>' + money(p.old) + '</s>' : '') + '</div>' +
+           '<button class="add" data-id="' + p.id + '">ضيفي للسلة</button></div></div>';
+    });
+    g.innerHTML = h;
+  }
+  function renderBar(){
+    var c = count(), t = total();
+    document.getElementById('bar').className = 'bar' + (c ? ' on' : '');
+    document.getElementById('barCnt').textContent = c;
+    document.getElementById('barTotal').textContent = money(t);
+  }
+  function renderItems(){
+    var box = document.getElementById('items'), h = '';
+    if (!count()) { h = '<div class="empty">السلة فاضية. اختاري منتج وضيفيه.</div>'; }
+    for (var k in cart) {
+      var p = byId[k]; if (!p) continue;
+      h += '<div class="it"><img src="' + p.img + '" alt=""><div class="t">' + esc(p.name) +
+           '<div class="p">' + money(p.price) + '</div></div><div class="qty">' +
+           '<button data-dec="' + p.id + '">-</button><span>' + cart[k] + '</span>' +
+           '<button data-inc="' + p.id + '">+</button></div></div>';
+    }
+    box.innerHTML = h;
+    document.getElementById('sumTotal').textContent = money(total());
+  }
+  function sync(){ save(); renderBar(); renderItems();
+    var btns = document.querySelectorAll('.add');
+    for (var i = 0; i < btns.length; i++) {
+      var id = btns[i].getAttribute('data-id');
+      btns[i].className = 'add' + (cart[id] ? ' in' : '');
+      btns[i].textContent = cart[id] ? 'في السلة (' + cart[id] + ')' : 'ضيفي للسلة';
+    }
+  }
+  function add(id){ cart[id] = (cart[id] || 0) + 1; sync(); }
+  function openSheet(){ document.getElementById('sheet').className = 'sheet on'; }
+  function closeSheet(){ document.getElementById('sheet').className = 'sheet'; }
+  document.addEventListener('click', function(e){
+    var t = e.target, id = t.getAttribute && (t.getAttribute('data-id') || t.getAttribute('data-inc') || t.getAttribute('data-dec'));
+    if (t.classList && t.classList.contains('add')) { add(id); return; }
+    if (t.getAttribute && t.getAttribute('data-inc')) { add(id); return; }
+    if (t.getAttribute && t.getAttribute('data-dec')) {
+      if (cart[id] > 1) cart[id]--; else delete cart[id];
+      sync(); return;
+    }
+  });
+  document.getElementById('go').onclick = openSheet;
+  document.getElementById('close').onclick = closeSheet;
+  document.getElementById('scrim').onclick = closeSheet;
+  document.getElementById('send').onclick = function(){
+    var lines = ['مرحبًا بونيستا، أبغى أطلب:'], n = 0;
+    for (var k in cart) { var p = byId[k]; if (!p) continue; n++;
+      lines.push(n + ') ' + p.name + ' × ' + cart[k] + ' = ' + money(p.price * cart[k])); }
+    if (!n) { openSheet(); return; }
+    lines.push('', 'الإجمالي: ' + money(total()));
+    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+  };
+  renderGrid(); sync();
+})();
+</script>
+</body>
+</html>
