@@ -160,7 +160,7 @@ footer a{color:#f6e3a8}
            '<div class="nm">' + esc(p.name) + '</div>' +
            (p.desc ? '<div class="ds">' + esc(p.desc) + '</div>' : '') +
            '<div class="pr"><b>' + money(p.price) + '</b>' + (off ? '<s>' + money(p.old) + '</s>' : '') + '</div>' +
-           '<button class="add" data-id="' + p.id + '">ضيفي للسلة</button></div></div>';
+           '<button class="add" data-id="' + p.id + '">ضيف للسلة</button></div></div>';
     });
     g.innerHTML = h;
   }
@@ -172,7 +172,7 @@ footer a{color:#f6e3a8}
   }
   function renderItems(){
     var box = document.getElementById('items'), h = '';
-    if (!count()) { h = '<div class="empty">السلة فاضية. اختاري منتج وضيفيه.</div>'; }
+    if (!count()) { h = '<div class="empty">السلة فاضية. اختار منتج وضيفه.</div>'; }
     for (var k in cart) {
       var p = byId[k]; if (!p) continue;
       h += '<div class="it">' + (p.img ? '<img src="' + p.img + '" alt="">' : '<div class="itph">' + (p.emoji || '\ud83d\udecd') + '</div>') + '<div class="t">' + esc(p.name) +
@@ -188,7 +188,7 @@ footer a{color:#f6e3a8}
     for (var i = 0; i < btns.length; i++) {
       var id = btns[i].getAttribute('data-id');
       btns[i].className = 'add' + (cart[id] ? ' in' : '');
-      btns[i].textContent = cart[id] ? 'في السلة (' + cart[id] + ')' : 'ضيفي للسلة';
+      btns[i].textContent = cart[id] ? 'في السلة (' + cart[id] + ')' : 'ضيف للسلة';
     }
   }
   function add(id){ cart[id] = (cart[id] || 0) + 1; sync(); }
