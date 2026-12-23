@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبايات بوكنان | عبايات كتف مطرزة بقماش مختار</title>
+<meta name="description" content="نموذج متجر إلكتروني لمتجر عبايات بوكنان: عبايات كتف مطرزة بأقمشة فرسان وشريفة وكريب ياباني.">
+<style>
+:root{ --bg:#0b1220; --card:#121a2b; --ink:#f3f1ea; --muted:#98a1b3; --accent:#c9a227; --line:rgba(255,255,255,.09); --accent-ink:#10131a; }
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI","Noto Naskh Arabic","Tahoma",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand .logo{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:var(--card)}
+.brand .mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--accent);color:var(--accent);font-weight:700}
+.brand b{font-size:19px;letter-spacing:.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand span{display:block;font-size:11px;color:var(--muted);letter-spacing:1px}
+.demo{font-size:11px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.hero{padding:34px 0 18px;text-align:center}
+.hero h1{font-size:clamp(24px,4.6vw,40px);margin:0 0 10px;line-height:1.35}
+.hero p{margin:0 auto;max-width:620px;color:var(--muted);font-size:15px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;justify-content:center;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:22px 0 10px}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.thumb{position:relative;aspect-ratio:3/4;background:#111;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}
+.card:hover .thumb img{transform:scale(1.04)}
+.badge{position:absolute;top:10px;inset-inline-start:10px;background:var(--accent);color:var(--accent-ink);font-size:11px;padding:3px 8px;border-radius:999px}
+.body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.name{font-size:14px;font-weight:600;margin:0}
+.prices{display:flex;align-items:baseline;gap:8px;margin-top:auto}
+.price{font-weight:700;color:var(--accent)}
+.old{font-size:12px;color:var(--muted);text-decoration:line-through}
+.btn{display:block;text-align:center;border:1px solid var(--accent);color:var(--accent);border-radius:10px;padding:8px;font-size:13px;margin-top:8px}
+.btn:hover{background:var(--accent);color:var(--accent-ink)}
+.section{padding:34px 0}
+.section h2{font-size:20px;margin:0 0 6px;text-align:center}
+.section .sub{text-align:center;color:var(--muted);font-size:13px;margin:0 0 18px}
+.contact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.contact a{border:1px solid var(--line);background:var(--card);padding:10px 18px;border-radius:999px;font-size:14px}
+.contact a:hover{border-color:var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:20px;padding:24px 0 34px;color:var(--muted);font-size:12px;text-align:center}
+.note{max-width:640px;margin:12px auto 0;line-height:1.9}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap row">
+  <div class="brand">
+    <div class="mark">ع</div>
+    <div><b>عبايات بوكنان</b><span>BUKANAN</span></div>
+  </div>
+  <div class="demo">نموذج مبدئي</div>
+</div></header>
+
+<div class="wrap hero">
+  <h1>عبايات كتف مطرزة.. تفاصيل تفرق</h1>
+  <p>أقمشة مختارة وتطريز يدوي بأسماء وأكواد لكل موديل. اختاري القطعة وشوفي التفاصيل.</p>
+</div>
+
+<div class="wrap">
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</div>
+
+<div class="section wrap">
+  <h2>تواصلي معنا</h2>
+  <p class="sub">تحبي تعرفي أكتر عن أي قطعة أو مقاس؟ كلمينا على طول</p>
+  <div class="contact"><a href="https://wa.me/966542942231" target="_blank" rel="noopener">واتساب</a><a href="https://www.tiktok.com/@bukanan.sa" target="_blank" rel="noopener">تيك توك</a><a href="https://www.instagram.com/Bukanan.sa" target="_blank" rel="noopener">انستجرام</a><a href="https://bukanan.sa/" target="_blank" rel="noopener">الموقع</a></div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>عبايات بوكنان · عبايات كتف مطرزة</div>
+    <div class="note">ده نموذج مبدئي من تصميمنا لمتجركم. المتجر الكامل يتبني باسمكم وبمنتجاتكم وأسعاركم وكل تفاصيلكم، وبيقدر يستقبل الطلبات والدفع أونلاين.</div>
+  </div>
+</footer>
+
+<script>
+const products = [{"name": "عباية كتف مطرزة WH 03 · قماش فرسان", "cat": "كتف مطرزة", "price": "517.25 ر.س", "old": "", "img": "https://img.zid.store/img/w=700,q=85,f=auto/https://media.zid.store/c699852a-99e4-4695-abc4-7e96e4dc74c5/ae7a1a16-b980-46b7-ad4e-941541b7f046.jpg", "link": "https://bukanan.sa/", "badge": ""}, {"name": "عباية كتف مطرزة WH 09 · شريفة بلس", "cat": "كتف مطرزة", "price": "483 ر.س", "old": "", "img": "https://img.zid.store/img/w=700,q=85,f=auto/https://media.zid.store/c699852a-99e4-4695-abc4-7e96e4dc74c5/290a2aa3-a475-4f5c-ab4b-571b44f7228c.jpg", "link": "https://bukanan.sa/", "badge": ""}, {"name": "عباية كتف مطرزة WH 07 · كريب صالونا", "cat": "كريب", "price": "695.75 ر.س", "old": "", "img": "https://img.zid.store/img/w=700,q=85,f=auto/https://media.zid.store/c699852a-99e4-4695-abc4-7e96e4dc74c5/0949b1e8-1ca8-4127-9496-2f30eec303ac.jpg", "link": "https://bukanan.sa/", "badge": ""}, {"name": "عباية كتف مطرزة WT 11 · قماش شريفة", "cat": "كتف مطرزة", "price": "506 ر.س", "old": "", "img": "https://img.zid.store/img/w=700,q=85,f=auto/https://media.zid.store/c699852a-99e4-4695-abc4-7e96e4dc74c5/593d8f87-6cc3-45fc-98be-07f1372edea4.jpg", "link": "https://bukanan.sa/", "badge": ""}, {"name": "عباية كتف مطرزة WT 09 · قماش شريفة", "cat": "كتف مطرزة", "price": "506 ر.س", "old": "", "img": "https://img.zid.store/img/w=700,q=85,f=auto/https://media.zid.store/c699852a-99e4-4695-abc4-7e96e4dc74c5/5d300322-c7f8-4191-839d-bb65ac54861c.jpg", "link": "https://bukanan.sa/", "badge": ""}, {"name": "عباية كتف مطرزة WH 20 · النسيج الأسود", "cat": "كتف مطرزة", "price": "483 ر.س", "old": "", "img": "https://img.zid.store/img/w=700,q=85,f=auto/https://media.zid.store/c699852a-99e4-4695-abc4-7e96e4dc74c5/a3b00db7-f009-49a4-904e-6886eb4087a9.jpg", "link": "https://bukanan.sa/", "badge": ""}, {"name": "عباية كتف مطرزة WH 15 · قماش غناتي", "cat": "كتف مطرزة", "price": "552 ر.س", "old": "", "img": "https://img.zid.store/img/w=700,q=85,f=auto/https://media.zid.store/c699852a-99e4-4695-abc4-7e96e4dc74c5/877214ed-afaa-4eab-8830-54ee3993b19f.jpg", "link": "https://bukanan.sa/", "badge": ""}, {"name": "عباية كتف مطرزة WH 13 · انترنت بلس", "cat": "كتف مطرزة", "price": "563.50 ر.س", "old": "", "img": "https://img.zid.store/img/w=700,q=85,f=auto/https://media.zid.store/c699852a-99e4-4695-abc4-7e96e4dc74c5/62b8d726-9443-4121-bc6b-429bef83eb36.jpg", "link": "https://bukanan.sa/", "badge": ""}, {"name": "عباية كتف مطرزة WT 12 · بليزر", "cat": "بليزر", "price": "690 ر.س", "old": "", "img": "https://img.zid.store/img/w=700,q=85,f=auto/https://media.zid.store/c699852a-99e4-4695-abc4-7e96e4dc74c5/f8f774f4-eb94-4a17-abbd-3d2553bcbb02.jpg", "link": "https://bukanan.sa/", "badge": ""}, {"name": "عباية كتف مطرزة WH 14 · النسيج الأسود", "cat": "كتف مطرزة", "price": "718.75 ر.س", "old": "", "img": "https://img.zid.store/img/w=700,q=85,f=auto/https://media.zid.store/c699852a-99e4-4695-abc4-7e96e4dc74c5/4935b058-4f06-41e4-9b37-b64fc78dd91b.jpg", "link": "https://bukanan.sa/", "badge": ""}];
+const cats = ["الكل", ...Array.from(new Set(products.map(p=>p.cat)))];
+const chips = document.getElementById('chips');
+const grid = document.getElementById('grid');
+let active = "الكل";
+function render(){
+  chips.innerHTML = cats.map(c=>`<button class="chip ${c===active?'on':''}" data-c="${c}">${c}</button>`).join('');
+  const list = products.filter(p=>active==="الكل"||p.cat===active);
+  grid.innerHTML = list.map(p=>`
+    <article class="card">
+      <div class="thumb">
+        ${p.badge?`<span class="badge">${p.badge}</span>`:''}
+        <img src="${p.img}" alt="${p.name}" loading="lazy">
+      </div>
+      <div class="body">
+        <h3 class="name">${p.name}</h3>
+        <div class="prices"><span class="price">${p.price}</span>${p.old?`<span class="old">${p.old}</span>`:''}</div>
+        <a class="btn" href="${p.link}" target="_blank" rel="noopener">شوفي التفاصيل</a>
+      </div>
+    </article>`).join('');
+  chips.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{active=b.dataset.c;render();});
+}
+render();
+</script>
+</body>
+</html>
