@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبايتي | عبايات سوداء فخمة بتصاميم راقية</title>
+<meta name="description" content="نموذج متجر إلكتروني لمتجر عبايتي: عبايات سوداء فخمة بمقاسات 50 إلى 60 وتفاصيل راقية.">
+<style>
+:root{ --bg:#faf7f2; --card:#ffffff; --ink:#1c1815; --muted:#6f675e; --accent:#7a4a2b; --line:#e8dfd3; --accent-ink:#ffffff; }
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI","Noto Naskh Arabic","Tahoma",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand .logo{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:var(--card)}
+.brand .mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--accent);color:var(--accent);font-weight:700}
+.brand b{font-size:19px;letter-spacing:.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand span{display:block;font-size:11px;color:var(--muted);letter-spacing:1px}
+.demo{font-size:11px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.hero{padding:34px 0 18px;text-align:center}
+.hero h1{font-size:clamp(24px,4.6vw,40px);margin:0 0 10px;line-height:1.35}
+.hero p{margin:0 auto;max-width:620px;color:var(--muted);font-size:15px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;justify-content:center;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:22px 0 10px}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.thumb{position:relative;aspect-ratio:3/4;background:#111;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}
+.card:hover .thumb img{transform:scale(1.04)}
+.badge{position:absolute;top:10px;inset-inline-start:10px;background:var(--accent);color:var(--accent-ink);font-size:11px;padding:3px 8px;border-radius:999px}
+.body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.name{font-size:14px;font-weight:600;margin:0}
+.prices{display:flex;align-items:baseline;gap:8px;margin-top:auto}
+.price{font-weight:700;color:var(--accent)}
+.old{font-size:12px;color:var(--muted);text-decoration:line-through}
+.btn{display:block;text-align:center;border:1px solid var(--accent);color:var(--accent);border-radius:10px;padding:8px;font-size:13px;margin-top:8px}
+.btn:hover{background:var(--accent);color:var(--accent-ink)}
+.section{padding:34px 0}
+.section h2{font-size:20px;margin:0 0 6px;text-align:center}
+.section .sub{text-align:center;color:var(--muted);font-size:13px;margin:0 0 18px}
+.contact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.contact a{border:1px solid var(--line);background:var(--card);padding:10px 18px;border-radius:999px;font-size:14px}
+.contact a:hover{border-color:var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:20px;padding:24px 0 34px;color:var(--muted);font-size:12px;text-align:center}
+.note{max-width:640px;margin:12px auto 0;line-height:1.9}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap row">
+  <div class="brand">
+    <div class="mark">ع</div>
+    <div><b>عبايتي</b><span>ABAYYTI</span></div>
+  </div>
+  <div class="demo">نموذج مبدئي</div>
+</div></header>
+
+<div class="wrap hero">
+  <h1>عبايات سوداء.. هيبة تُلبس وأناقة تُلاحظ</h1>
+  <p>كولكشن خريف 2026: قصّات مدروسة وأقمشة مختارة، بمقاسات من 50 لـ 60. اختاري القطعة وشوفي التفاصيل.</p>
+</div>
+
+<div class="wrap">
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</div>
+
+<div class="section wrap">
+  <h2>تواصلي معنا</h2>
+  <p class="sub">تحبي تعرفي أكتر عن أي قطعة أو مقاس؟ كلمينا على طول</p>
+  <div class="contact"><a href="https://www.tiktok.com/@abayyti" target="_blank" rel="noopener">تيك توك</a><a href="https://www.instagram.com/abayyti36" target="_blank" rel="noopener">انستجرام</a><a href="https://abayyti.com/" target="_blank" rel="noopener">الموقع</a></div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>عبايتي · عبايات سوداء فخمة</div>
+    <div class="note">ده نموذج مبدئي من تصميمنا لمتجركم. المتجر الكامل يتبني باسمكم وبمنتجاتكم وأسعاركم وكل تفاصيلكم، وبيقدر يستقبل الطلبات والدفع أونلاين.</div>
+  </div>
+</footer>
+
+<script>
+const products = [{"name": "عباية كشميري ترند", "cat": "عبايات", "price": "192 ر.س", "old": "268.80 ر.س", "img": "https://abayyti.com/wp-content/uploads/2026/10/1aebee46-dcbf-44b3-92fa-406f75a31835-281.25x500-tSVIASaCy2fabB6Nn5xT4BKFX6ZqGdfsAGRGwaCf.jpg", "link": "https://abayyti.com/", "badge": "تخفيض"}, {"name": "عباية رشا", "cat": "عبايات", "price": "210 ر.س", "old": "294 ر.س", "img": "https://abayyti.com/wp-content/uploads/2026/10/f9d83806-0ea0-4a11-9f7a-1fd4835f5868-279.39464493597x500-peHXKRCCqPjXMYyF6aisHeJBvWkkHbCSnNuGcV8o-1.png", "link": "https://abayyti.com/", "badge": "تخفيض"}, {"name": "عباية طويق", "cat": "عبايات", "price": "180 ر.س", "old": "252 ر.س", "img": "https://abayyti.com/wp-content/uploads/2026/10/278171b0-62af-4639-b8d8-b000bed9200b-375x500-ZHhcahiXJMP7ZoP4vR0mwXsEeWmPWvVV5XrOjnhF.png", "link": "https://abayyti.com/", "badge": "تخفيض"}, {"name": "عباية طيف", "cat": "عبايات", "price": "210 ر.س", "old": "294 ر.س", "img": "https://abayyti.com/wp-content/uploads/2026/10/9067a1e4-b097-45e8-8b22-3376b52c0422-564x1000-kcBkL8TzOZBBBMrCN4QDGsSeIp78rEsIzXw7qVGV-1.png", "link": "https://abayyti.com/", "badge": "تخفيض"}, {"name": "عبايه نرجس", "cat": "عبايات", "price": "200 ر.س", "old": "280 ر.س", "img": "https://abayyti.com/wp-content/uploads/2026/10/078e4958-2bf6-47aa-844d-e64867bfa8c4-281.25x500-61eZw2qboUooRKp4dtGqqnrNW72rGWzflIMgksxW-1.jpg", "link": "https://abayyti.com/", "badge": "تخفيض"}];
+const cats = ["الكل", ...Array.from(new Set(products.map(p=>p.cat)))];
+const chips = document.getElementById('chips');
+const grid = document.getElementById('grid');
+let active = "الكل";
+function render(){
+  chips.innerHTML = cats.map(c=>`<button class="chip ${c===active?'on':''}" data-c="${c}">${c}</button>`).join('');
+  const list = products.filter(p=>active==="الكل"||p.cat===active);
+  grid.innerHTML = list.map(p=>`
+    <article class="card">
+      <div class="thumb">
+        ${p.badge?`<span class="badge">${p.badge}</span>`:''}
+        <img src="${p.img}" alt="${p.name}" loading="lazy">
+      </div>
+      <div class="body">
+        <h3 class="name">${p.name}</h3>
+        <div class="prices"><span class="price">${p.price}</span>${p.old?`<span class="old">${p.old}</span>`:''}</div>
+        <a class="btn" href="${p.link}" target="_blank" rel="noopener">شوفي التفاصيل</a>
+      </div>
+    </article>`).join('');
+  chips.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{active=b.dataset.c;render();});
+}
+render();
+</script>
+</body>
+</html>
