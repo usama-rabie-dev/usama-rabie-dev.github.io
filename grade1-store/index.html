@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قريد ون | محمصة قهوة مختصة في الرياض</title>
+<meta name="description" content="نموذج متجر إلكتروني لمحمصة قريد ون: محاصيل بن مختصة بتحميص طازج في الرياض.">
+<style>
+:root{ --bg:#f7f2ea; --card:#ffffff; --ink:#241c14; --muted:#6f6357; --accent:#8a5a2b; --line:#e6dccd; --accent-ink:#ffffff; }
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI","Noto Naskh Arabic","Tahoma",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand .logo{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:var(--card)}
+.brand .mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--accent);color:var(--accent);font-weight:700}
+.brand b{font-size:19px;letter-spacing:.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand span{display:block;font-size:11px;color:var(--muted);letter-spacing:1px}
+.demo{font-size:11px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.hero{padding:34px 0 18px;text-align:center}
+.hero h1{font-size:clamp(24px,4.6vw,40px);margin:0 0 10px;line-height:1.35}
+.hero p{margin:0 auto;max-width:620px;color:var(--muted);font-size:15px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;justify-content:center;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:22px 0 10px}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.thumb{position:relative;aspect-ratio:3/4;background:#111;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}
+.card:hover .thumb img{transform:scale(1.04)}
+.badge{position:absolute;top:10px;inset-inline-start:10px;background:var(--accent);color:var(--accent-ink);font-size:11px;padding:3px 8px;border-radius:999px}
+.body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.name{font-size:14px;font-weight:600;margin:0}
+.prices{display:flex;align-items:baseline;gap:8px;margin-top:auto}
+.price{font-weight:700;color:var(--accent)}
+.old{font-size:12px;color:var(--muted);text-decoration:line-through}
+.btn{display:block;text-align:center;border:1px solid var(--accent);color:var(--accent);border-radius:10px;padding:8px;font-size:13px;margin-top:8px}
+.btn:hover{background:var(--accent);color:var(--accent-ink)}
+.section{padding:34px 0}
+.section h2{font-size:20px;margin:0 0 6px;text-align:center}
+.section .sub{text-align:center;color:var(--muted);font-size:13px;margin:0 0 18px}
+.contact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.contact a{border:1px solid var(--line);background:var(--card);padding:10px 18px;border-radius:999px;font-size:14px}
+.contact a:hover{border-color:var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:20px;padding:24px 0 34px;color:var(--muted);font-size:12px;text-align:center}
+.note{max-width:640px;margin:12px auto 0;line-height:1.9}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap row">
+  <div class="brand">
+    <div class="mark">م</div>
+    <div><b>محمصة قريد ون</b><span>GRADE ONE ROASTERY</span></div>
+  </div>
+  <div class="demo">نموذج مبدئي</div>
+</div></header>
+
+<div class="wrap hero">
+  <h1>محاصيل بن مختارة.. بتحميص طازج</h1>
+  <p>محاصيل من إثيوبيا وكولومبيا واليمن وأوغندا، بتحميص على حسب طلبك. اختار المحصول وشوف التفاصيل.</p>
+</div>
+
+<div class="wrap">
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</div>
+
+<div class="section wrap">
+  <h2>تواصلي معنا</h2>
+  <p class="sub">تحبي تعرفي أكتر عن أي قطعة أو مقاس؟ كلمينا على طول</p>
+  <div class="contact"><a href="https://www.tiktok.com/@grade1_sa" target="_blank" rel="noopener">تيك توك</a><a href="https://www.instagram.com/grade1_sa" target="_blank" rel="noopener">انستجرام</a><a href="https://grade1.sa/" target="_blank" rel="noopener">الموقع</a></div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>محمصة قريد ون · محمصة قهوة مختصة · الرياض</div>
+    <div class="note">ده نموذج مبدئي من تصميمنا لمتجركم. المتجر الكامل يتبني باسمكم وبمنتجاتكم وأسعاركم وكل تفاصيلكم، وبيقدر يستقبل الطلبات والدفع أونلاين.</div>
+  </div>
+</footer>
+
+<script>
+const products = [{"name": "إثيوبيا هلو بيرتي", "cat": "محاصيل البن", "price": "76 ر.س", "old": "", "img": "https://img.zid.store/img/w=600,q=80,f=auto/https://media.zid.store/c1ebe7af-1a78-488f-9832-e1c70efe336a/a49ab07f-1c7a-4090-b9d6-d6490ebaf0fd.png", "link": "https://grade1.sa/", "badge": "جديد"}, {"name": "كولومبيا فراولة", "cat": "محاصيل البن", "price": "60 ر.س", "old": "75 ر.س", "img": "https://img.zid.store/img/w=600,q=80,f=auto/https://media.zid.store/c1ebe7af-1a78-488f-9832-e1c70efe336a/6286dd59-cdf2-4f62-b083-6790dd6582b0.png", "link": "https://grade1.sa/", "badge": "خصم 20%"}, {"name": "إثيوبيا نانسيبو", "cat": "محاصيل البن", "price": "56 ر.س", "old": "", "img": "https://img.zid.store/img/w=600,q=80,f=auto/https://media.zid.store/c1ebe7af-1a78-488f-9832-e1c70efe336a/6b1d60d0-698d-4153-8484-3c10e5d66278.png", "link": "https://grade1.sa/", "badge": "مميز"}, {"name": "أوغندا ماناناسي", "cat": "محاصيل البن", "price": "49 ر.س", "old": "", "img": "https://img.zid.store/img/w=600,q=80,f=auto/https://media.zid.store/c1ebe7af-1a78-488f-9832-e1c70efe336a/e6b6ee07-7d96-4445-a239-5251ae836dbc.jpeg", "link": "https://grade1.sa/", "badge": ""}, {"name": "اليمن حراز", "cat": "محاصيل البن", "price": "على الطلب", "old": "", "img": "https://img.zid.store/img/w=600,q=80,f=auto/https://media.zid.store/c1ebe7af-1a78-488f-9832-e1c70efe336a/c9f270ac-5deb-4722-a03f-3f26d2ee373a.png", "link": "https://grade1.sa/", "badge": ""}];
+const cats = ["الكل", ...Array.from(new Set(products.map(p=>p.cat)))];
+const chips = document.getElementById('chips');
+const grid = document.getElementById('grid');
+let active = "الكل";
+function render(){
+  chips.innerHTML = cats.map(c=>`<button class="chip ${c===active?'on':''}" data-c="${c}">${c}</button>`).join('');
+  const list = products.filter(p=>active==="الكل"||p.cat===active);
+  grid.innerHTML = list.map(p=>`
+    <article class="card">
+      <div class="thumb">
+        ${p.badge?`<span class="badge">${p.badge}</span>`:''}
+        <img src="${p.img}" alt="${p.name}" loading="lazy">
+      </div>
+      <div class="body">
+        <h3 class="name">${p.name}</h3>
+        <div class="prices"><span class="price">${p.price}</span>${p.old?`<span class="old">${p.old}</span>`:''}</div>
+        <a class="btn" href="${p.link}" target="_blank" rel="noopener">شوفي التفاصيل</a>
+      </div>
+    </article>`).join('');
+  chips.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{active=b.dataset.c;render();});
+}
+render();
+</script>
+</body>
+</html>
